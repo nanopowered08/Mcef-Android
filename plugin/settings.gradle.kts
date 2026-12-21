@@ -34,7 +34,9 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
-        maven("https://codeberg.org/api/packages/cefrium/maven")
+        maven("https://maven.cefrium.com") {
+            content { includeGroup("com.cefrium") }
+        }
     }
 }
 
