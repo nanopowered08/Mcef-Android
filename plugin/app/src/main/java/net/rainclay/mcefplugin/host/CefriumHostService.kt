@@ -2138,8 +2138,8 @@ class CefriumHostService : Service() {
 
   // ── 语言 ────────────────────────────────────────────────────────
   try {
-    hooked(navigator, 'language', 'zh-CN');
-    hooked(navigator, 'languages', ['zh-CN', 'zh', 'en']);
+    hooked(navigator, 'language', 'en-US');
+    hooked(navigator, 'languages', ['en-US', 'en']);
   } catch (e) { /* ignore */ }
 
   // ── 改写结果自检（写进日志，不弹窗）────────────────────────────
@@ -2172,7 +2172,7 @@ class CefriumHostService : Service() {
         private val DESKTOP_UA_CDP_PARAMS: String = """
             {
               "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-              "acceptLanguage": "zh-CN,zh;q=0.9,en;q=0.8",
+              "acceptLanguage": "en-US,en;q=0.9",
               "platform": "Win32",
               "userAgentMetadata": {
                 "brands": [
